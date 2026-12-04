@@ -1,26 +1,21 @@
-/* =====================================================
-   base.css - design tokens, reset, typography, scrollbars
-   Loaded on every page. Change colours HERE and the whole
-   site updates (that is what CSS variables are for).
-   ===================================================== */
+
 :root {
-  --bg: #000;            /* page / sidebar-gap black      */
-  --panel: #121212;      /* main panels (your original)   */
-  --card: #181818;       /* card resting colour           */
-  --card-hover: #262626; /* card hover colour             */
-  --line: #2a2a2a;      /* thin dividers                 */
+  --bg: #000;           
+  --panel: #121212;      
+  --card: #181818;       
+  --card-hover: #262626;
+  --line: #2a2a2a;
   --text: #fff;
-  --muted: #b3b3b3;      /* secondary text                */
-  --green: #1ed760;      /* Spotify-style accent          */
+  --muted: #b3b3b3;
+  --green: #1ed760;      
   --radius: 12px;
   --radius-sm: 8px;
-  --player-h: 80px;      /* height of bottom player       */
-  --tab-h: 0px;          /* mobile tab bar (set in responsive.css) */
+  --player-h: 80px;      
+  --tab-h: 0px;          
   --ease: 0.25s ease;
 }
 
-/* border-box = padding no longer makes elements bigger than their width.
-   This one line fixes the 100vh overflow bug from the old layout. */
+
 *, *::before, *::after { box-sizing: border-box; }
 
 body {
@@ -37,16 +32,16 @@ ul { list-style: none; margin: 0; padding: 0; }
 h1, h2, h3, p { margin: 0; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
 
-/* Keyboard focus ring (accessibility) */
+
 :focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
 
-/* ---------- Scrollbars ---------- */
+
 * { scrollbar-width: thin; scrollbar-color: #4d4d4d transparent; }
 ::-webkit-scrollbar { width: 10px; height: 10px; }
 ::-webkit-scrollbar-thumb { background: #4d4d4d; border-radius: 10px; border: 2px solid transparent; background-clip: content-box; }
 ::-webkit-scrollbar-thumb:hover { background: #7a7a7a; background-clip: content-box; }
 
-/* ---------- Gradient palette: use class g1..g12 on any element ---------- */
+
 .g1  { background: linear-gradient(135deg, #7b2ff7, #3a1c8f); }
 .g2  { background: linear-gradient(135deg, #e8115b, #7a0c35); }
 .g3  { background: linear-gradient(135deg, #4b6cb7, #1e3264); }
@@ -60,7 +55,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .g11 { background: linear-gradient(135deg, #38526b, #16232f); }
 .g12 { background: linear-gradient(135deg, #1d8a99, #0b3b45); }
 
-/* Respect users who turn animations off in their OS */
+
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
