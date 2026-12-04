@@ -1,13 +1,7 @@
-/* =====================================================
-   layout.css - the page "shell": sidebar, main panel, top bar
-   ===================================================== */
 
-/* .app is a 2-column CSS Grid: [sidebar | main].
-   Bottom padding reserves room for the fixed music player,
-   so the player never covers your content. */
 .app {
   display: grid;
-  grid-template-columns: 300px minmax(0, 1fr); /* minmax(0,..) stops wide content causing horizontal scroll */
+  grid-template-columns: 300px minmax(0, 1fr); 
   gap: 8px;
   height: 100vh;
   height: 100dvh;
@@ -16,7 +10,7 @@
 
 .panel { background: var(--panel); border-radius: var(--radius); }
 
-/* ---------- Sidebar ---------- */
+
 .sidebar { display: flex; flex-direction: column; gap: 8px; min-height: 0; }
 .nav { padding: 8px 12px; }
 .brand { padding: 8px 12px 4px; }
@@ -57,7 +51,7 @@
 .box-p1 { font-size: 1rem; font-weight: 600; }
 .box-p2 { font-size: 0.85rem; color: var(--muted); margin-top: 4px; }
 
-/* Your original pill button, now with hover + pointer */
+
 .badge {
   background: #fff; color: #000; border-radius: 100px;
   padding: 0 1rem; height: 2rem; font-weight: 700; font-size: 0.85rem;
@@ -69,11 +63,11 @@
 .badge.dark-badge:hover { background: #1f1f1f; }
 .topbar .badge { margin-top: 0; }
 
-/* ---------- Main panel ---------- */
+
 .main-content {
   min-width: 0; overflow-x: hidden; overflow-y: auto;
   border-radius: var(--radius);
-  /* coloured glow at the top; "local" makes it scroll with the content */
+
   background-color: var(--panel);
   background-image: linear-gradient(180deg, var(--glow, #16382a) 0, var(--panel) 340px);
   background-repeat: no-repeat;
@@ -82,7 +76,7 @@
 }
 .page { padding: 0 24px 32px; }
 
-/* ---------- Sticky top bar (your original idea) ---------- */
+
 .topbar {
   position: sticky; top: 0; z-index: 10;
   display: flex; justify-content: space-between; align-items: center; gap: 12px;
@@ -97,7 +91,7 @@
 .avatar { width: 32px; height: 32px; border-radius: 50%; background: #2a2a2a; display: grid; place-items: center; transition: transform var(--ease); }
 .avatar:hover { transform: scale(1.08); }
 
-/* ---------- Sections ---------- */
+
 .section { margin-top: 28px; }
 .section-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px; }
 h2 { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.01em; }
@@ -105,5 +99,5 @@ h2 { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.01em; }
 .show-all:hover { text-decoration: underline; color: var(--text); }
 .page-title { font-size: clamp(1.6rem, 3vw, 2rem); font-weight: 800; margin-top: 8px; }
 
-/* Responsive grid: as many 160px+ columns as fit, no media query needed */
+
 .card-container { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 16px; }
