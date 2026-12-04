@@ -21,24 +21,6 @@ A modern **Spotify-inspired music streaming interface** built using HTML5 and CS
   <img src="./Screenshot/Dashboard-3.png" width="300">
 </p>
 
-## 📸 Application Screenshots
-
-<details>
-<summary>🎵 View More Screenshots</summary>
-
-### Dashboard View 2
-
-<p align="center">
-  <img src="Screenshot/Dashboard-2.png" width="450" alt="Spotify Dashboard View 2"/>
-</p>
-
-### Dashboard View 3
-
-<p align="center">
-  <img src="Screenshot/Dashboard-3.png" width="450" alt="Spotify Dashboard View 3"/>
-</p>
-
-</details>
 
 ## 🛠️ Technologies Used
 
