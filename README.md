@@ -51,13 +51,6 @@ Want to see the interface? Run the project locally using the instructions below 
 
 <img width="953" height="484" alt="image" src="https://github.com/user-attachments/assets/597f0e43-c76d-4c2f-90c5-335aacea1dbe" />
 
-
-<p align="center">
-  <img src="screenshots/spotify-home.png" alt="Spotify Frontend Clone Preview" width="90%"/>
-</p>
-
-
-
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
